@@ -1,11 +1,6 @@
 ---
-title: Med Notes
+title: Legend of Medicine
 ---
 Welcome to the vault.
 
-- [[Pharmacokinetics I]]---
-title: Welcome to Quartz
----
-
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+- [[Pharmacokinetics I]]
