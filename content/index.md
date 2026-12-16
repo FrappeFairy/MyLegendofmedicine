@@ -1,6 +1,8 @@
-—
+---
 title: Legend of Medicine
-—
+---
+
+
 Welcome to my incredible notes homies
 ## Cellular Response 1
 - [[Acute Inflammation]]
